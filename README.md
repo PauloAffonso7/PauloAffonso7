@@ -28,4 +28,5 @@ Português - Nativo | Inglês - Intermediário | Espanhol - Intermediário
 ### 📫 Contato
 - LinkedIn: https://www.linkedin.com/in/paulo-a-023a58244/
 - E-mail: paulomariano7@hotmail.com
-- Serra Negra/SP - Disponível para Amparo/SP
+- Disponível para Brasil e Mundo!!!
+- "Available in Brazil and worldwide"
